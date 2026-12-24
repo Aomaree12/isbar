@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="th"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -74,7 +73,7 @@ dialog{width:min(680px,calc(100vw - 24px));max-height:92vh;border:2px solid var(
 <script>
 {
 // ถ้าเปิดหน้านี้จาก GitHub ให้วาง URL ของ Web App ที่ลงท้ายด้วย /exec ในบรรทัดนี้ ถ้าเปิดจาก Apps Script ไม่ต้องใส่
-const API='';
+const API='https://script.google.com/macros/s/AKfycbxQ69Prbde3f08ueP5lMnu9Fz5ZjO8ZwpboWzCsU5usnKOrkq2BNg1eHBCmsqcca4vXzA/exec';
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),uid=()=>Math.random().toString(36).slice(2,10),H=36e5;
 const p2=n=>String(n).padStart(2,'0'),loc=d=>{d=new Date(d);return`${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}T${p2(d.getHours())}:${p2(d.getMinutes())}`},now=()=>loc(Date.now()),today=()=>now().slice(0,10);
 const D=s=>new Date(s.length<11?s+'T00:00':s),dt=s=>{if(!s)return'';const d=D(s);return isNaN(d)?s:d.toLocaleDateString('th-TH',{day:'numeric',month:'short',year:'2-digit'})+(s.length>10?` ${p2(d.getHours())}.${p2(d.getMinutes())} น.`:'')},dn=s=>s?Math.round((D(today())-D(s.slice(0,10)))/864e5):0;
